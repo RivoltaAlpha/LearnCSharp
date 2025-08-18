@@ -1,0 +1,15 @@
+D:\projects\LearnCSharp\MyCSharpApp\bin\Debug\net9.0\MyCSharpApp.exe
+D:\projects\LearnCSharp\MyCSharpApp\bin\Debug\net9.0\MyCSharpApp.deps.json
+D:\projects\LearnCSharp\MyCSharpApp\bin\Debug\net9.0\MyCSharpApp.runtimeconfig.json
+D:\projects\LearnCSharp\MyCSharpApp\bin\Debug\net9.0\MyCSharpApp.dll
+D:\projects\LearnCSharp\MyCSharpApp\bin\Debug\net9.0\MyCSharpApp.pdb
+D:\projects\LearnCSharp\MyCSharpApp\obj\Debug\net9.0\MyCSharpApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\LearnCSharp\MyCSharpApp\obj\Debug\net9.0\MyCSharpApp.AssemblyInfoInputs.cache
+D:\projects\LearnCSharp\MyCSharpApp\obj\Debug\net9.0\MyCSharpApp.AssemblyInfo.cs
+D:\projects\LearnCSharp\MyCSharpApp\obj\Debug\net9.0\MyCSharpApp.csproj.CoreCompileInputs.cache
+D:\projects\LearnCSharp\MyCSharpApp\obj\Debug\net9.0\MyCSharpApp.sourcelink.json
+D:\projects\LearnCSharp\MyCSharpApp\obj\Debug\net9.0\MyCSharpApp.dll
+D:\projects\LearnCSharp\MyCSharpApp\obj\Debug\net9.0\refint\MyCSharpApp.dll
+D:\projects\LearnCSharp\MyCSharpApp\obj\Debug\net9.0\MyCSharpApp.pdb
+D:\projects\LearnCSharp\MyCSharpApp\obj\Debug\net9.0\MyCSharpApp.genruntimeconfig.cache
+D:\projects\LearnCSharp\MyCSharpApp\obj\Debug\net9.0\ref\MyCSharpApp.dll
