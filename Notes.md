@@ -1,0 +1,176 @@
+# Introduction to C#
+
+C# (pronounced "C-Sharp") is a simple, modern, general-purpose, object-oriented programming language developed by Microsoft within its .NET initiative led by Anders Hejlsberg.
+
+## Who Uses C#?
+
+- **Software & Web Developers**: Ideal for .NET, ASP.NET, and full-stack development
+- **Game Developers**: Primary language for Unity 3D
+- **Mobile Developers**: Build cross-platform apps with Xamarin
+- **AI & Machine Learning**: C# supports ML.NET for AI applications
+
+## Why Learn C#?
+
+- **Versatile**: Used in Web, Mobile, and Game Development
+- **Easy to Learn**: Similar to Java & C++
+- **Powerful & Secure**: Type-safe and managed by the .NET runtime
+
+## Getting Started with C#
+
+To run C# programs, you need the following tools:
+
+- **.NET SDK**: [Download from dotnet.microsoft.com](https://dotnet.microsoft.com/en-us/)
+- **A Code Editor**: VS Code, Visual Studio, or any online compiler
+
+> **Note**: You don't need to install anything to follow along! Run the examples below right here in our tutorial!
+
+## C# Syntax & Basics
+
+Your first code:
+
+```csharp
+using System; // Imports System namespace for basic functions
+
+class FirstProgram // Defines a class named Program
+{
+    static void Main(string[] args) // Entry point of the program
+    {
+        // Print text hello world to the console
+        Console.WriteLine("Hello World!");
+    }
+}
+```
+
+C# programs follow a structured format unlike JS or Python:
+
+```javascript
+console.log("hello world");
+```
+
+```python
+print('hello world')
+```
+
+### Comments in C#
+
+```csharp
+// This is a single-line comment
+
+/*
+ * This is a multi-line comment
+ */
+```
+
+## C# Variables & Data Types
+
+```csharp
+using System;
+
+class DataTypes
+{
+    static void Main()
+    {
+        int age = 25;
+        string name = "Tiffany";
+
+        Console.WriteLine("Name: " + name);
+        Console.WriteLine("Age: " + age);
+    }
+}
+```
+
+### Data Types in C#
+
+| Type   | Size    | Example                |
+| ------ | ------- | ---------------------- |
+| int    | 4 bytes | `int x = 100;`         |
+| double | 8 bytes | `double pi = 3.14;`    |
+| char   | 2 bytes | `char letter = 'A';`   |
+| string | Varies  | `string name = "C#";`  |
+| bool   | 1 byte  | `bool isAlive = true;` |
+
+```csharp
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        double price = 99.99;
+        bool isAvailable = true;
+
+        Console.WriteLine("Price: $" + price);
+        Console.WriteLine("In Stock: " + isAvailable);
+    }
+}
+```
+
+## Loops in C#
+
+C# supports various loops:
+
+| Loop Type     | Usage                           |
+| ------------- | ------------------------------- |
+| for loop      | Known number of iterations      |
+| while loop    | Repeats while condition is true |
+| do-while loop | Runs at least once              |
+
+```csharp
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        for (int i = 1; i <= 5; i++)
+        {
+            Console.WriteLine("Iteration: " + i);
+        }
+    }
+}
+```
+
+## C# Functions & Methods
+
+Functions allow reusability
+
+```csharp
+using System;
+
+class WritingFunctions
+{
+    static void Greetings(string name)
+    {
+        Console.WriteLine("Hello " + name + ", how are you doing??");
+    }
+
+    static void Main()
+    {
+        Greetings("Tiffany");
+        Greetings("Mwaniki");
+    }
+}
+```
+
+## OOP in C# (Classes & Objects)
+
+_This section will be expanded with more content about Object-Oriented Programming concepts in C#._
+
+## C# File Handling (Read & Write)
+
+This will create a file called test.txt in your local directory.
+
+```csharp
+using System;
+using System.IO;
+
+class Program
+{
+    static void Main()
+    {
+        File.WriteAllText("test.txt", "Hello, C#!");
+        string content = File.ReadAllText("test.txt");
+        Console.WriteLine("File Content: " + content);
+    }
+}
+```
