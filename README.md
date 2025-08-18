@@ -1,6 +1,7 @@
 # C# Program Structure - A Beginner's Guide
 
-I Tiffany Welcome to learning C#(Drum roll🥁🥁🥁)😂😂😂! This guide will walk you through the basic structure of a C# program, starting with the simplest example and building up your understanding step by step.
+I Tiffany Welcome you to learning C#(Drum roll🥁🥁)😂😂😂! 
+This guide will walk you through the basic structure of a C# program, starting with the simplest example and building up your understanding step by step.
 
 ## What is a C# Program?
 
@@ -231,4 +232,4 @@ Now that you understand the basic structure, you're ready to learn about:
 - Methods and functions
 - Object-oriented programming concepts
 
-Remember, every expert programmer started with "Hello World" - you're on the right path!
+Remember, every programmer started with "Hello World" - you're on the right path😌😌!
