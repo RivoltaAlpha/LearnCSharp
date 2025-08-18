@@ -22,7 +22,7 @@ To run C# programs, you need the following tools:
 - **.NET SDK**: [Download from dotnet.microsoft.com](https://dotnet.microsoft.com/en-us/)
 - **A Code Editor**: VS Code, Visual Studio, or any online compiler
 
-> **Note**: You don't need to install anything to follow along! Run the examples below right here in our tutorial!
+> **Note**: You can use Either code editors
 
 ## C# Syntax & Basics
 
@@ -154,7 +154,26 @@ class WritingFunctions
 
 ## OOP in C# (Classes & Objects)
 
-_This section will be expanded with more content about Object-Oriented Programming concepts in C#._
+```csharp
+class Car
+{
+    public string Brand;
+    public void ShowCarBrand()
+    {
+        Console.WriteLine("Car Brand: " + Brand);
+    }
+}
+
+class UseCar
+{
+    static void Main()
+    {
+        Car mycar = new Car();
+        mycar.Brand = "Audi";
+        mycar.ShowCarBrand();
+    }
+}
+```
 
 ## C# File Handling (Read & Write)
 
