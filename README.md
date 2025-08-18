@@ -5,11 +5,11 @@ This guide will walk you through the basic structure of a C# program, starting w
 
 ## What is a C# Program?
 
-A C# program is a set of instructions written in the C# programming language that tells the computer what to do. Every C# program follows a specific structure that makes it organized and easy to understand.
+A program is a set of instructions written in a specific programming language that tells the computer what to do. Every C# program follows a specific structure that makes it organized and easy to understand.
 
 ## Your First C# Program: Hello World
 
-Let's start with the most famous programming example - a program that displays "Hello World" on the screen:
+Let's start with the most famous programming example - "Hello World"
 
 ```csharp
 using System;
@@ -32,9 +32,9 @@ namespace HelloWorldApp
 Hello World
 ```
 
-Don't worry if this looks confusing at first! Let's break it down piece by piece.
+Don't worry if this looks confusing at first! Let's break it down piece by piece😌😌.
 
-## Breaking Down the Hello World Program
+## Breaking Down our Hello World Program
 
 ### 1. Using Statements
 ```csharp
@@ -181,6 +181,21 @@ namespace UserInputApp
 - **Classes:** Use PascalCase (e.g., `HelloWorld`, `Calculator`)
 - **Methods:** Use PascalCase (e.g., `Main`, `GetUserName`)
 - **Variables:** Use camelCase (e.g., `userName`, `totalSum`)
+## Official C# Naming Conventions
+
+C# uses specific naming styles to keep code clear and consistent:
+
+- **PascalCase** for type names, namespaces, and all public members.
+- **camelCase** for method parameters and local variables.
+
+**Summary of C# Conventions:**
+
+- **Classes/Methods:** `MyClass`, `GetUserName()` (PascalCase)
+- **Variables/Parameters:** `userName`, `totalCount` (camelCase)
+- **Private fields:** `_userName` (underscore + camelCase)
+- **Constants:** `MaxValue` (PascalCase)
+
+> **Note:** Bottom line: Stick with PascalCase and camelCase for C# - it's what the entire C# ecosystem expects! 🙂
 
 ## Access Modifiers
 
@@ -210,7 +225,7 @@ class Example
 
 ### Using Command Line
 1. Save your code as `program.cs`
-2. Open Command Prompt
+2. Open Command Prompt/Terminal **Ctrl + `*** (Ctrl + backtick)
 3. Navigate to your file's location
 4. Type: `csc program.cs` (this compiles your code)
 5. Type: `program.exe` (this runs your program)
